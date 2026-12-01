@@ -17,4 +17,6 @@ string client::getnom() const{
 
  string client::getid() const {
     return id_ ;
+
  }
+ 
