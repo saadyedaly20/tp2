@@ -12,7 +12,7 @@ private :
     string prenom_ ;
 public :
      client( string id , string nom , string prenom )
-     string getid() ;
-     string getnom();
-     string getprenom() ;
+     string getid() const ;
+     string getnom() const ;
+     string getprenom() const ;
 }

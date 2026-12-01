@@ -16,12 +16,12 @@ date::date(int jour , int mois , int annee){
     }
 }
  date::getjour()const{
-    return jour_ ;
+    return this ->jour_ :
  }
 
  date::getannee() const {
-    return annee_ ;
+    return this->annee_ ;
  }
  date::getmois() const {
-    return mois_ ;
+    return this->mois_;
  }
